@@ -1,0 +1,23 @@
+{
+  "skill_name": "trace-paper-followups",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I keep running into references to Meta's Segment Anything Model (SAM), arxiv 2304.02643. Can you trace what later papers actually built on it or improved it, and write up how the main follow-ups compare to the original? I care about which ones genuinely extend/beat it vs just cite it in passing.",
+      "expected_output": "A judged citation set (extends/improves/competes/unrelated) saved to JSON, link verification, the top follow-ups downloaded, and a comparison.md with per-paper relation/main idea/what changed/limitations against SAM.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Here's a paper I'm building on: https://arxiv.org/abs/2106.09685 (LoRA). What came after it? I'd like to know which follow-up papers genuinely improve on LoRA versus the ones that are parallel alternatives, with a short comparison of the notable ones.",
+      "expected_output": "Separate citations/judged/comparison files; verdicts assigned by reading abstracts; links verified; a readable comparison of the most-cited LoRA follow-ups.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Survey the impact of the Mamba state-space model paper (arxiv 2312.00752) — what did the research community do with it in the year after? Focus on architectures that extend or replace parts of it.",
+      "expected_output": "End-to-end run: fetch citing papers, judge them, verify links, download + digest the top extends/improves papers, and produce a comparison document grounded in the seed paper read first.",
+      "files": []
+    }
+  ]
+}
